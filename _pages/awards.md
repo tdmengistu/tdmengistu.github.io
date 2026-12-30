@@ -32,7 +32,6 @@ nav_order: 3
     </div>
   </div>
 
-
   <div class="academic-timeline-row">
     <div class="academic-timeline-date">Jun. 2024</div>
     <div class="academic-timeline-content">
