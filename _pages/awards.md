@@ -43,7 +43,7 @@ nav_order: 3
   <div class="academic-timeline-row">
     <div class="academic-timeline-date">Mar. 2021 ~</div>
     <div class="academic-timeline-content">
-      <span class="academic-timeline-title">Doctoral Research Scholarship</span>
+      <span class="academic-timeline-title">Doctoral Research Scholarship Award</span>
       <span class="academic-timeline-meta"></span>
     </div>
   </div>
